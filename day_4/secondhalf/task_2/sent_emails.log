@@ -1,0 +1,4 @@
+[2026-12-17T16:59:24.447822+00:00] TO=p1 | SUBJECT=Idea for Acme Corp | BODY=Hi Priya, quick idea for Acme Corp.
+[2026-12-17T16:59:24.462849+00:00] TO=p2 | SUBJECT=Idea for Globex | BODY=Hi Arjun, quick idea for Globex.
+[2026-12-17T16:59:24.474406+00:00] TO=p3 | SUBJECT=Idea for Initech | BODY=Hi Meera, quick idea for Initech.
+[2026-12-17T16:59:24.512831+00:00] TO=p5 | SUBJECT=Updated Hooli subject | BODY=Edited email body for Hooli.
